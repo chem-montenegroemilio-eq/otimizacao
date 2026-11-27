@@ -3,6 +3,7 @@
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 
 ---
+Repositório desenvolvido com rigor técnico, linha a linha, sem vibe coding. 
 
 `otimizacao` é uma biblioteca Python educacional voltada à validação e ao aprendizado do **Método Simplex**, passo-a-passo, em portugués, pensada para as aulas de otimização dentro do território brasileiro.
 
